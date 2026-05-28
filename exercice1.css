@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #1e4a3a, #2e6b52);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+}
+
+.carte-profil {
+  background: white;
+  max-width: 370px;
+  width: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.bande-haut {
+  background: linear-gradient(120deg, #1e4a3a, #2e6b52);
+  padding: 25px 20px 40px;
+  text-align: center;
+}
+
+.bande-haut p {
+  color: rgba(255,255,255,0.6);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.corps-carte {
+  padding: 0 20px 20px 20px;
+}
+
+.zone-photo {
+  display: flex;
+  justify-content: center;
+  margin-top: -40px;
+  margin-bottom: 15px;
+}
+
+.rond-photo {
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  border: 4px solid white;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.rond-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.infos {
+  background: #f0f5f2;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 20px;
+}
+
+.ligne {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #cde0d4;
+}
+
+.ligne:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #1e4a3a;
+  font-size: 0.8rem;
+}
+
+.valeur {
+  color: #6b7c74;
+  font-size: 0.8rem;
+  text-align: right;
+  max-width: 55%;
+}
+
+.competences {
+  margin-bottom: 20px;
+}
+
+.titre-competences {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #1e4a3a;
+  margin-bottom: 10px;
+}
+
+.liste-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  background: #e6f0ea;
+  color: #1e4a3a;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 30px;
+}
+
+.btn-contact {
+  width: 100%;
+  padding: 10px;
+  background: #e07a2c;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-contact:hover {
+  background: #c5671f;
+}
